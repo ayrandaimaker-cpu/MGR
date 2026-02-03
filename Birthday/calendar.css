@@ -1,0 +1,113 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #ffe6f0;
+    text-align: center;
+    padding: 50px;
+    color: #333;
+}
+
+.calendar-container {
+    max-width: 600px;
+    margin: 0 auto;
+    background: #fff0f5;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+h1 {
+    color: #ff3399;
+}
+
+.calendar {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.calendar th, .calendar td {
+    border: 1px solid #ccc;
+    padding: 15px;
+    text-align: center;
+}
+
+.calendar td a {
+    text-decoration: none;
+    color: white;
+    display: block;
+    background-color: #ff3399;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+    margin: 0 auto;
+    transition: background-color 0.3s;
+}
+
+.calendar td a:hover {
+    background-color: #cc0066;
+}
+
+p {
+    margin-top: 20px;
+    font-size: 18px;
+}
+
+
+.next-button {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 25px;
+  background-color: #ff3399;
+  color: white;
+  text-decoration: none;
+  border-radius: 10px;
+  font-size: 18px;
+  transition: background-color 0.3s;
+}
+
+.next-button:hover {
+  background-color: #cc0066;
+}
+
+.gallery-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* Base photo style */
+.photo {
+  width: 20%;            /* default size */
+  padding-top: 20%;      /* maintain square aspect ratio */
+  position: relative;
+  cursor: pointer;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+/* Use pseudo-element for the image */
+.photo::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  transition: transform 0.3s ease;
+}
+
+/* Hover effect: enlarge image to 40% width */
+.photo:hover {
+  transform: scale(2); /* doubles the size */
+  z-index: 10;         /* ensures it stays on top */
+}
+
+/* Different images for each photo */
+.photo1::before { background-image: url('/images/boracay.jpg'); }
+.photo2::before { background-image: url('/images/anawangin.jpg'); }
+.photo3::before { background-image: url('/images/bantayan2.jpg'); }
+.photo4::before { background-image: url('/images/olango.jpg'); }
+
