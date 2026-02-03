@@ -1,0 +1,31 @@
+h1::first-letter{
+    font-size: 2em;
+    font-style: italic;
+}
+p::first-line{
+    background-color: rgb(241, 241, 6);
+}
+p::selection{
+    color: rgb(16, 225, 22);
+    background-color: rgb(128, 125, 125);
+}
+#fruit li::before{
+    
+}
+#apple::after{
+    content: "🍎";
+}
+#orange::after{
+    content: "🍊";
+}
+#banana::after{
+    content: "🍌";
+}
+#fruit li::marker{
+    content: "✔️";
+    color: rgb(7, 219, 7);
+}
+#fruit::selection{
+    color: rgb(14, 226, 14);
+    background-color: grey;
+}

@@ -1,0 +1,18 @@
+@font-face{
+    src: url(fonts/Roboto-VariableFont_wdth,wght.ttf);
+    font-family: Roboto-VariableFont;
+}
+@font-face{
+    src: url(fonts/OpenSans-VariableFont_wdth,wght.ttf);
+    font-family: OpenSans-VariableFont;
+}
+
+h1{
+    font-family: Roboto-VariableFont, arial;
+}
+p{
+    font-family: OpenSans-VariableFont, "courier new";
+    font-size: 1em;
+    font-weight: bold;
+    font-style: italic;
+}

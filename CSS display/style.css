@@ -1,0 +1,12 @@
+div{
+    background-color: rgb(252, 14, 14);
+    width: 100px;
+    height: 100px;
+    display: block;
+}
+span{
+    background-color: rgb(52, 52, 218);
+    width: 100px;
+    height: 100px;
+    display: inline;
+}
